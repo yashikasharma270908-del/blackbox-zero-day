@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080909">
+  <title>BLACKBOX: ZERO DAY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+
+  <main id="app">
+    <section id="intro" class="screen">
+      <div class="eyebrow">CLASSIFIED // ARCHIVE 001</div>
+      <h1>BLACKBOX<span>: ZERO DAY</span></h1>
+      <p class="subtitle">TEN ARCHIVES. ONE IMPOSSIBLE MYSTERY.</p>
+      <p class="intro-copy">
+        An unknown intelligence has left ten encrypted archives.
+        Every archive contains a piece of the truth.
+        Nothing is what it appears to be.
+      </p>
+      <button id="startBtn" class="primary-btn">INITIALIZE SYSTEM</button>
+      <p class="tiny">FICTIONAL PUZZLE SIMULATION // VERSION 1.0</p>
+    </section>
+
+    <section id="game" class="screen hidden">
+      <header>
+        <div class="brand">BLACKBOX<span>//ZERO</span></div>
+        <div id="status">SYSTEM ONLINE</div>
+      </header>
+
+      <div class="stats">
+        <div>ARCHIVE <strong id="levelNumber">01</strong>/10</div>
+        <div>UNLOCKED <strong id="progress">0</strong>/10</div>
+        <div>HINTS <strong id="hints">3</strong></div>
+      </div>
+
+      <div class="progress-track">
+        <div id="progressBar"></div>
+      </div>
+
+      <section class="terminal">
+        <div class="terminal-heading">
+          <span>SECURE TERMINAL</span>
+          <span class="online">● ENCRYPTED</span>
+        </div>
+
+        <div id="log" aria-live="polite"></div>
+
+        <div class="puzzle-card">
+          <div id="difficulty" class="difficulty">EXTREME</div>
+          <h2 id="puzzleTitle">ARCHIVE 01</h2>
+          <p id="puzzleDescription"></p>
+          <div id="puzzleContent" class="puzzle-content"></div>
+
+          <form id="answerForm">
+            <input id="answerInput" autocomplete="off"
+              placeholder="ENTER SOLUTION..." required>
+            <button type="submit">SUBMIT ↗</button>
+          </form>
+
+          <div class="actions">
+            <button id="hintBtn" class="secondary-btn">REQUEST HINT</button>
+            <button id="evidenceBtn" class="secondary-btn">EVIDENCE BOARD</button>
+          </div>
+          <p id="feedback" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section id="evidence" class="panel hidden">
+        <div class="panel-heading">
+          <h3>RECOVERED EVIDENCE</h3>
+          <button id="closeEvidence">CLOSE ×</button>
+        </div>
+        <div id="evidenceList"></div>
+      </section>
+
+      <footer>
+        <span>BLACKBOX RESEARCH DIVISION</span>
+        <span>ALL SYSTEMS SIMULATED</span>
+      </footer>
+    </section>
+
+    <section id="ending" class="screen hidden">
+      <div class="eyebrow">ARCHIVE 010 // COMPLETE</div>
+      <h1>THE TRUTH<span> IS RELATIVE.</span></h1>
+      <p id="endingText"></p>
+      <button id="restartBtn" class="primary-btn">RESTART INVESTIGATION</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
